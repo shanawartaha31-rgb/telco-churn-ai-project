@@ -1,0 +1,9 @@
+# Everything above plus what the full analysis notebook needs
+-r requirements.txt
+lightgbm>=4.0
+optuna>=3.0
+torch>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+scipy>=1.10
+jupyter
