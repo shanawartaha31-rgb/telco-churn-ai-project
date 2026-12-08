@@ -1,0 +1,17 @@
+# Trained model files are rebuilt by `python -m src.train` (a few seconds)
+models/*.joblib
+models/metrics.json
+# Files the notebook writes when it runs
+results/
+
+predictions.csv
+# Python / editor clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
